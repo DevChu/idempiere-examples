@@ -17,6 +17,7 @@
 					<hbox>
 						<checkbox use="org.adempiere.webui.component.Checkbox" id="multiCurrency" label="${arg.multiCurrency}"></checkbox>
 						<checkbox use="org.adempiere.webui.component.Checkbox" id="autoWriteOff" label="${arg.autoWriteOff}" tooltiptext="${arg.autoWriteOff_tooltiptext}"></checkbox>
+						<timepicker format="HH:mm" width="120px" onChange="Clients.log(self.getValue())"/>
 					</hbox>
 				</cell>
 			</row>
